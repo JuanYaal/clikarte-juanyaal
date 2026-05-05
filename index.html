@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>ClikArte</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #020617;
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #7c3aed, #06b6d4);
+    }
+    h1 { font-size: 3em; margin: 0; }
+    section { padding: 50px 20px; }
+
+    .social-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      width: 140px;
+      height: 140px;
+      background: #0f172a;
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-decoration: none;
+      color: white;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.1);
+    }
+
+    .instagram:hover { background: #E1306C; }
+    .facebook:hover { background: #1877F2; }
+    .youtube:hover { background: #FF0000; }
+    .tiktok:hover { background: #000000; }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>CLIKARTE</h1>
+  <p>Arte y música para la transformación social</p>
+</header>
+
+<section>
+  <h2>Sobre el proyecto</h2>
+  <p>
+    ClikArte impulsa el talento artístico en procesos de rehabilitación,
+    utilizando la música y el arte como herramientas de prevención de adicciones.
+  </p>
+</section>
+
+<section>
+  <h2>Síguenos</h2>
+  <div class="social-container">
+    <a href="#" class="card instagram">📸 Instagram</a>
+    <a href="#" class="card facebook">📘 Facebook</a>
+    <a href="#" class="card youtube">▶️ YouTube</a>
+    <a href="#" class="card tiktok">🎵 TikTok</a>
+  </div>
+</section>
+
+</body>
+</html>
